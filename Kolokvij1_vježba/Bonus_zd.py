@@ -10,8 +10,8 @@
 #     print()
 
 # moguće riješiti u dvije linije koda:
-for a in range(9, -1, -1):
-    print("-" * a + "*" + "-" * (9 - a))
+for a in range(14, -1, -1):
+    print("-" * a + "*" + "-" * (14 - a))
 
 # A obrnuto na isti način:
 
