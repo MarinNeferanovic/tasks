@@ -1,2 +1,2 @@
-Ovo je prvi redak.
-Ovo je drugi redak.
+Ovo je prva linija
+Ovo je druga linija
